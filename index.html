@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LOBSTAR: Crimson Sovereign</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="vignette"></div>
+
+<section class="hero">
+    <img src="assets/lobstar.jpg" class="portrait">
+    <div class="title">
+        <h1>LOBSTAR</h1>
+        <h2>Crimson Sovereign</h2>
+        <button id="startBtn">Enter the Abyss</button>
+    </div>
+</section>
+
+<section class="game-section hidden">
+    <canvas id="gameCanvas" width="1000" height="550"></canvas>
+    <div class="hud">
+        <div>Health: <span id="hp">100</span></div>
+        <div>Score: <span id="score">0</span></div>
+    </div>
+</section>
+
+<script src="game.js"></script>
+</body>
+</html>
